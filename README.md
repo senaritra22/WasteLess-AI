@@ -6,7 +6,12 @@ WasteLess AI helps a college mess estimate meal demand and choose a preparation 
 
 ## Run the demo
 
-Install **Python 3.12**, extract the complete ZIP and open a terminal in the extracted `WasteLess-AI` folder.
+Install **Python 3.12** and Git, then clone the repository and open its folder.
+
+```sh
+git clone https://github.com/senaritra22/WasteLess-AI.git
+cd WasteLess-AI
+```
 
 **Windows (Command Prompt)**
 
